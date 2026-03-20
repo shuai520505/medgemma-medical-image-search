@@ -1,0 +1,11 @@
+transformers>=4.38.0
+accelerate>=0.27.0
+torch
+# FAISS: 根据平台选择（见 FAISS_INSTALLATION.md）
+# faiss-gpu  # Linux/Kaggle with GPU
+faiss-cpu    # Windows/Kaggle（默认，兼容性最好）
+numpy
+pillow
+tqdm
+gradio>=4.0
+
